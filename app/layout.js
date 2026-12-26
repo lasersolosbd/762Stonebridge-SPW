@@ -8,21 +8,21 @@ export const metadata = {
   metadataBase: new URL("https://762stonebridge.solomonhomeservices.com"),
 
   title: {
-    default: "762 Stonebridge Drive — Longmont, CO 80503 | $460,000 | Solomon Home Services",
+    default: "SOLD: 762 Stonebridge Drive — Longmont, CO 80503 | Solomon Home Services",
     template: "%s | Solomon Home Services",
   },
 
   description:
-    "A 2019-built townhome in Parkes at Stonebridge, Longmont, CO 80503. 3 bed · 2.5 bath · 1,549 sq ft · 2-car garage · Listed at $460,000. Served by St. Vrain Valley schools. Listed by Mark Solomon, REALTOR®.",
+    "SOLD: a 2019-built townhome in Parkes at Stonebridge, Longmont, CO 80503. 3 bed · 2.5 bath · 1,549 sq ft · 2-car garage. Listed and sold by Mark Solomon, REALTOR®.",
 
   alternates: {
     canonical: "https://762stonebridge.solomonhomeservices.com/",
   },
 
   openGraph: {
-    title: "762 Stonebridge Drive — Longmont, CO 80503 | $460,000",
+    title: "SOLD: 762 Stonebridge Drive — Longmont, CO 80503",
     description:
-      "A 2019-built townhome in Parkes at Stonebridge. 3 bed · 2.5 bath · 1,549 sq ft · 2-car garage. Listed by Mark Solomon, REALTOR®. Schedule a tour today.",
+      "A 2019-built townhome in Parkes at Stonebridge. 3 bed · 2.5 bath · 1,549 sq ft · 2-car garage. Listed and sold by Mark Solomon, REALTOR®. Thinking of selling in the Parkes?",
     url: "https://762stonebridge.solomonhomeservices.com/",
     siteName: "Solomon Home Services",
     images: [
@@ -39,9 +39,9 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "762 Stonebridge Drive — Longmont, CO 80503 | $460,000",
+    title: "SOLD: 762 Stonebridge Drive — Longmont, CO 80503",
     description:
-      "3 bed · 2.5 bath · 1,549 sq ft · Built 2019 · 2-car garage. Listed by Mark Solomon, REALTOR®.",
+      "SOLD · 3 bed · 2.5 bath · 1,549 sq ft · Built 2019. Listed and sold by Mark Solomon, REALTOR®.",
     images: ["/02-MG_6804.jpg"],
   },
   robots: {

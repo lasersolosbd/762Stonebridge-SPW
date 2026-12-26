@@ -163,7 +163,7 @@ export default function AIIntakeWidget() {
           <div className="bg-white/[0.07] rounded-[0_12px_12px_12px] px-4 py-3 text-sm text-[#e8e0d0] leading-relaxed max-w-[280px]">
             {isCalling && "Great! The agent is on the line. You can start speaking now."}
             {textSubmitted && `Awesome, ${firstName}! Your chat agent is now initialized. Let's begin checking out 762 Stonebridge!`}
-            {showFormFields && "Hi! I'm the AI agent for 762 Stonebridge Drive. I can answer your questions, help you schedule a tour, or connect you with Mark directly. Before we start — what's your name and best phone number?"}
+            {showFormFields && "Hi! I'm the AI agent for 762 Stonebridge Drive. This home has sold, but I can answer questions about it and the Parkes, or connect you with Mark directly. Before we start — what's your name and best phone number?"}
           </div>
         </div>
 

@@ -1,14 +1,14 @@
 import AIIntakeWidget from "@/components/AIIntakeWidget";
 import PhotoGallery from "@/components/PhotoGallery";
-export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "762 Stonebridge Drive, Longmont CO 80503 | 3BD/2.5BA Townhome For Sale",
+  title: "762 Stonebridge Drive, Longmont CO 80503 | SOLD | Parkes at Stonebridge",
   description:
-    "762 Stonebridge Drive, Longmont, CO 80503. 3 bed, 2.5 bath, 1,549 sq ft townhome listed at $460,000 in Parkes at Stonebridge. Built 2019. 2-car garage. Walk directly to the community park. Eagle Crest B+, Silver Creek High A. Listed by Mark Solomon, REALTOR® — Solomon Home Services at Real Broker, LLC.",
+    "SOLD: 762 Stonebridge Drive, Longmont, CO 80503, a 3 bed, 2.5 bath, 1,549 sq ft townhome in Parkes at Stonebridge, sold October 2026 by Mark Solomon, REALTOR® — Solomon Home Services at Real Broker, LLC. Thinking of selling in the Parkes? Get a no-obligation house valuation.",
   keywords: [
     "762 Stonebridge Drive Longmont CO",
-    "Parkes at Stonebridge townhome for sale",
-    "Longmont CO 80503 homes for sale",
+    "Parkes at Stonebridge townhome sold",
+    "sell my house Parkes at Stonebridge",
+    "Longmont CO 80503 house valuation",
     "3 bedroom townhome Longmont Colorado",
     "townhome near park Longmont",
     "Solomon Home Services listing",
@@ -20,14 +20,14 @@ export const metadata = {
     locale: "en_US",
     url: "https://762stonebridge.solomonhomeservices.com",
     siteName: "Solomon Home Services",
-    title: "762 Stonebridge Drive — Longmont, CO 80503 | $460,000",
+    title: "SOLD: 762 Stonebridge Drive — Longmont, CO 80503",
     description:
       "A single property website by Solomon Home Services - Mark Solomon, REALTOR®",
     images: [{ url: "/02-MG_6804.jpg", width: 1200, height: 630, alt: "762 Stonebridge Drive, Longmont, CO 80503" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "762 Stonebridge Drive — Longmont, CO 80503 | $460,000",
+    title: "SOLD: 762 Stonebridge Drive — Longmont, CO 80503",
     description: "A single property website by Solomon Home Services - Mark Solomon, REALTOR®",
     images: ["/02-MG_6804.jpg"],
   },
@@ -44,7 +44,7 @@ const jsonLd = {
       "name": "762 Stonebridge Drive, Longmont, CO 80503",
       "url": "https://762stonebridge.solomonhomeservices.com",
       "description": "A 2019-built luxury townhome in the Parkes at Stonebridge community. 3 bedrooms, 2.5 bathrooms, 1,549 square feet, 2-car garage, versatile study loft, Hardiboard exterior, forced air heat, central A/C. Steps from the community park. Top-rated St. Vrain Valley schools.",
-      "offers": { "@type": "Offer", "price": "460000", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "validFrom": "2026-05-14" },
+      "offers": { "@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/SoldOut", "validFrom": "2026-05-14", "validThrough": "2026-10-02" },
       "address": { "@type": "PostalAddress", "streetAddress": "762 Stonebridge Drive", "addressLocality": "Longmont", "addressRegion": "CO", "postalCode": "80503", "addressCountry": "US" },
       "geo": { "@type": "GeoCoordinates", "latitude": "40.1583", "longitude": "-105.0603" },
       "image": "https://762stonebridge.solomonhomeservices.com/02-MG_6804.jpg",
@@ -88,87 +88,16 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What is the asking price for 762 Stonebridge Drive, Longmont CO?", "acceptedAnswer": { "@type": "Answer", "text": "762 Stonebridge Drive, Longmont, CO 80503 is listed at $460,000. 3 bed, 2.5 bath, 1,549 sq ft townhome in Parkes at Stonebridge, listed by Mark Solomon with Solomon Home Services at Real Broker, LLC." } },
+        { "@type": "Question", "name": "Is 762 Stonebridge Drive, Longmont CO still for sale?", "acceptedAnswer": { "@type": "Answer", "text": "No. 762 Stonebridge Drive, Longmont, CO 80503, a 3 bed, 2.5 bath, 1,549 sq ft townhome in Parkes at Stonebridge, sold in October 2026. It was listed and sold by Mark Solomon with Solomon Home Services at Real Broker, LLC." } },
         { "@type": "Question", "name": "What subdivision is 762 Stonebridge Drive in?", "acceptedAnswer": { "@type": "Answer", "text": "762 Stonebridge Drive is in the Parkes at Stonebridge subdivision in Longmont, CO 80503 — an 18-acre community with luxury townhomes, a private pocket park, walking trails, and picnic areas." } },
         { "@type": "Question", "name": "What schools serve 762 Stonebridge Drive, Longmont CO?", "acceptedAnswer": { "@type": "Answer", "text": "The property is served by St. Vrain Valley School District: Eagle Crest Elementary (B+), Altona Middle (A-), and Silver Creek High School (A, 96% graduation rate)." } },
         { "@type": "Question", "name": "When was 762 Stonebridge Drive built?", "acceptedAnswer": { "@type": "Answer", "text": "762 Stonebridge Drive was built in 2019 with durable Hardiboard fiber cement siding — essentially newer construction with low deferred maintenance." } },
         { "@type": "Question", "name": "Does 762 Stonebridge Drive have a garage?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — an attached 2-car garage of approximately 472 square feet." } },
-        { "@type": "Question", "name": "How do I schedule a showing for 762 Stonebridge Drive?", "acceptedAnswer": { "@type": "Answer", "text": "Call or text Mark Solomon at (816) 853-5467, email mark@solomonhomeservices.com, or use the AI agent on this page 24/7." } },
+        { "@type": "Question", "name": "I own a house in Parkes at Stonebridge. What is it worth?", "acceptedAnswer": { "@type": "Answer", "text": "Mark Solomon, who sold 762 Stonebridge Drive and lives in the Parkes, will prepare a no-obligation house valuation. Call or text (816) 853-5467 or email mark@solomonhomeservices.com." } },
       ],
     },
   ],
 };
-
-// ---------------------------------------------------------------------------
-// OPEN HOUSE SCHEDULE
-// Add or remove dates here as needed. Each open house expires at 3:00 PM MT
-// on the day of the event. Once all dates have passed, only the Private
-// Showing card is displayed.
-//
-// NOTE: All date math below is computed in America/Denver (Mountain) time,
-// not the server's local timezone. Vercel's Node runtime runs in UTC, so
-// using new Date().getDay()/getHours() directly would make the "3:00 PM
-// cutoff" check fire hours too early and skip today's open house.
-// ---------------------------------------------------------------------------
-function getUpcomingOpenHouses() {
-  // Get "now" as Mountain Time wall-clock values, regardless of server timezone
-  const nowMT = new Date(
-    new Date().toLocaleString("en-US", { timeZone: "America/Denver" })
-  );
-
-  // Find the next Saturday on or after today
-  const day = nowMT.getDay();
-  const hour = nowMT.getHours();
-  const minutes = nowMT.getMinutes();
-
-  let daysUntilFirst;
-  if (day === 6) {
-    const pastOpenHouse = hour > 15 || (hour === 15 && minutes > 0);
-    daysUntilFirst = pastOpenHouse ? 7 : 0;
-  } else {
-    daysUntilFirst = (6 - day + 7) % 7 || 7;
-  }
-
-  // Build the next 8 Saturdays, skipping July 4th
-  const saturdays = [];
-  let candidate = new Date(nowMT);
-  candidate.setDate(nowMT.getDate() + daysUntilFirst);
-  candidate.setHours(0, 0, 0, 0);
-
-  while (saturdays.length < 2) {
-    const isJuly4 = candidate.getMonth() === 6 && candidate.getDate() === 4;
-    if (!isJuly4) {
-      saturdays.push(new Date(candidate));
-    }
-    candidate.setDate(candidate.getDate() + 7);
-  }
-
-  return saturdays.map((date, idx) => ({
-    month: date.toLocaleString("en-US", { month: "short" }),
-    day: date.getDate(),
-    dow: "Sat",
-    time: "1:00 PM – 3:00 PM",
-    badge: "Open House",
-    badgeStyle: "gold",
-    featured: idx === 0,
-    headline: null,
-    subline: "Public Open House · All welcome",
-    cta: null,
-  }));
-}
-// Private Showing card — always appended after open house dates
-const PRIVATE_SHOWING_CARD = {
-  month: null, day: null, dow: null,
-  time: "By Appointment Only",
-  badge: "Private Showing",
-  badgeStyle: "navy",
-  featured: false,
-  headline: "Private Showing",
-  subline: "Want to see it on your schedule? Call Mark directly and we'll make it happen — no waiting for the next open house.",
-  cta: { label: "📞 Call Mark: (816) 853-5467", href: "tel:8168535467" },
-};
-
-// ---------------------------------------------------------------------------
 
 const nbhdCards = [
   { title: "Luxury townhome community", body: "Custom landscaping, architectural consistency, and pride of ownership throughout. You know the kind of neighborhood where people actually take care of their homes? That's this one.", iconIndex: 0 },
@@ -231,9 +160,6 @@ function NbhdIcon({ index }) {
 }
 
 export default function StonebridgePage() {
-  const upcomingOpenHouses = getUpcomingOpenHouses();
-  const openHouses = [...upcomingOpenHouses, PRIVATE_SHOWING_CARD];
-
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -253,20 +179,19 @@ export default function StonebridgePage() {
             A luxury townhome where your front door opens directly into one of Longmont&apos;s most beautiful subdivision community parks. No, really — it&apos;s literally called the Parkes. Because of the park.
           </p>
           <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 w-full sm:w-auto mt-8">
-            <a href="#contact" className="inline-flex justify-center items-center gap-2 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[12px] font-semibold px-6 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 hover:-translate-y-px whitespace-nowrap w-full sm:w-auto">Schedule a Tour →</a>
+            <a href="https://www.solomonhomeservices.com/#contact" target="_blank" rel="noopener noreferrer" className="inline-flex justify-center items-center gap-2 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[12px] font-semibold px-6 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 hover:-translate-y-px whitespace-nowrap w-full sm:w-auto">What&apos;s My House Worth? →</a>
             <a href="#description" className="inline-flex justify-center text-white border border-white/30 bg-white/[0.07] hover:bg-white/[0.14] hover:border-white/60 text-[12px] font-medium px-5 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 whitespace-nowrap w-full sm:w-auto">See the Details</a>
-            <a href="#openhouse" className="inline-flex justify-center text-white border border-white/30 bg-white/[0.07] hover:bg-white/[0.14] hover:border-white/60 text-[12px] font-medium px-5 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 whitespace-nowrap w-full sm:w-auto">Open House</a>
-          </div>
+                      </div>
         </div>
         <div className="relative bg-[#243259] min-h-[360px] lg:min-h-0">
           <div className="absolute inset-0 border-l border-white/[0.08]">
             <img src="/02-MG_6804.jpg" alt="762 Stonebridge Drive Exterior" className="w-full h-full object-cover" />
           </div>
           <div className="absolute top-8 left-8">
-            <span className="text-[11px] font-semibold text-white tracking-[0.12em] uppercase bg-[#c9973a]/80 border border-[#c9973a] px-4 py-1.5 rounded">Active Listing</span>
+            <span className="text-[11px] font-semibold text-white tracking-[0.12em] uppercase bg-[#c9973a]/80 border border-[#c9973a] px-4 py-1.5 rounded">Sold</span>
           </div>
           <div className="absolute bottom-6 right-6">
-            <span className="text-[10px] font-medium text-white tracking-widest uppercase bg-[#c9973a]/80 backdrop-blur-sm border border-[#c9973a] px-4 py-1.5 rounded-full">Offered at: $460,000</span>
+            <span className="text-[10px] font-medium text-white tracking-widest uppercase bg-[#c9973a]/80 backdrop-blur-sm border border-[#c9973a] px-4 py-1.5 rounded-full">Sold · October 2026</span>
           </div>
         </div>
       </section>
@@ -300,9 +225,9 @@ export default function StonebridgePage() {
               </h2>
               <div className="space-y-5">
                 <p className="drop-cap text-[17px] text-[#1a2744] leading-[1.75]">Picture your morning routine: coffee in hand, you open your front door, and instead of staring at someone else&apos;s bumper, you step directly into a beautiful community park. Not &quot;nearby.&quot; Not &quot;a short drive.&quot; Literally the park is right there, because someone named this subdivision the Parkes at Stonebridge — yes, with an e — and they had the audacity to make it accurate.</p>
-                <p className="text-[17px] text-[#1a2744] leading-[1.75]">Built in 2019, this 1,549 sq ft townhome with only one owner and this is your opportunity to change that! Hardiboard siding, forced air with central A/C, and well maintained, just for you! It&apos;s the real estate equivalent of buying a certified pre-owned vehicle — except the vehicle is a house, and the park is free.</p>
+                <p className="text-[17px] text-[#1a2744] leading-[1.75]">Built in 2019, this 1,549 sq ft townhome had only one owner before it sold this fall. Hardiboard siding, forced air with central A/C, and well maintained, just for you! It&apos;s the real estate equivalent of buying a certified pre-owned vehicle — except the vehicle is a house, and the park is free.</p>
                 <p className="text-[17px] text-[#1a2744] leading-[1.75]">Three bedrooms, 2.5 bathrooms, and a 2-car garage make this place genuinely livable. But here&apos;s what the MLS doesn&apos;t tell you: at the top of the stairs, there&apos;s a placed for a desk to create your own study — that will make you feel like you finally have your life together. Home office? Creative studio? Dedicated &quot;do not disturb&quot; zone? The answer is yes, and also yes, and also yes.</p>
-                <p className="text-[17px] text-[#1a2744] leading-[1.75]">Eagle Crest Elementary (B+), Altona Middle (A-), and Silver Creek High (A) form your school pipeline. The Diagonal makes Boulder a 15-minute commute. And Longmont&apos;s Dry Creek Trail system is essentially your backyard. The question isn&apos;t whether this is a good fit. The question is how fast you want to move on it.</p>
+                <p className="text-[17px] text-[#1a2744] leading-[1.75]">Eagle Crest Elementary (B+), Altona Middle (A-), and Silver Creek High (A) form your school pipeline. The Diagonal makes Boulder a 15-minute commute. And Longmont&apos;s Dry Creek Trail system is essentially your backyard. If you own one of these in the Parkes, buyers are looking for exactly what you have.</p>
               </div>
               <ul className="mt-8 divide-y divide-[#1a2744]/10">
                 {[
@@ -341,8 +266,8 @@ export default function StonebridgePage() {
                     </div>
                   ))}
                 </div>
-                <a href="#openhouse" className="mt-8 block text-center bg-[#c9973a] hover:bg-[#ddb564] text-white text-[13px] font-semibold px-6 py-4 rounded-lg tracking-widest uppercase transition-colors duration-200">
-                  See Open House Dates →
+                <a href="https://www.solomonhomeservices.com/#contact" target="_blank" rel="noopener noreferrer" className="mt-8 block text-center bg-[#c9973a] hover:bg-[#ddb564] text-white text-[13px] font-semibold px-6 py-4 rounded-lg tracking-widest uppercase transition-colors duration-200">
+                  What&apos;s My House Worth? →
                 </a>
               </div>
             </div>
@@ -368,7 +293,7 @@ export default function StonebridgePage() {
           <p className="text-[16px] text-[#1a2744]/60 mb-10">All 25 photos — click any image to open the full viewer. Use arrow keys to browse.</p>
           <PhotoGallery />
           <div className="mt-14 flex flex-col sm:flex-row items-center gap-5 justify-center">
-            <a href="#openhouse" className="inline-flex items-center gap-2 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[13px] font-semibold px-10 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 hover:-translate-y-px">See Open House Dates →</a>
+            <a href="https://www.solomonhomeservices.com/#contact" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[13px] font-semibold px-10 py-4 rounded-lg tracking-widest uppercase transition-all duration-200 hover:-translate-y-px">What&apos;s My House Worth? →</a>
             <a href="#contact" className="text-[#1a2744] border border-[#1a2744]/20 hover:border-[#c9973a] hover:text-[#c9973a] text-[13px] font-medium px-8 py-4 rounded-lg tracking-widest uppercase transition-all duration-200">Talk to the AI Agent</a>
           </div>
         </div>
@@ -419,65 +344,37 @@ export default function StonebridgePage() {
         </div>
       </section>
 
-      <section id="openhouse" className="bg-white py-24">
+      <section id="sold" className="bg-white py-24">
         <div className="max-w-[1200px] mx-auto px-8 lg:px-16">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
             <div>
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-6 h-px bg-[#c9973a]" />
-                <span className="text-[11px] font-medium text-[#c9973a] tracking-[0.14em] uppercase">Come See It</span>
+                <span className="text-[11px] font-medium text-[#c9973a] tracking-[0.14em] uppercase">Sold</span>
               </div>
               <h2 className="text-[#1a2744] font-light leading-tight mb-5" style={{ fontFamily: "var(--font-display)", fontSize: "clamp(32px,4vw,48px)" }}>
-                {upcomingOpenHouses.length > 0
-                  ? <>Upcoming <em className="italic text-[#c9973a]">open house</em> dates.</>
-                  : <>Schedule a <em className="italic text-[#c9973a]">private showing.</em></>
-                }
+                This one&apos;s <em className="italic text-[#c9973a]">sold.</em> Is yours next?
               </h2>
-              {upcomingOpenHouses.length > 0 ? (
-                <>
-                  <p className="text-[15px] text-[#1a2744]/65 leading-[1.75] mb-4">
-                    No pressure, no hard sell, no one following you from room to room saying &quot;can you just picture yourself here?&quot; Come see the home, walk the park, ask questions — or just enjoy the finishes.
-                  </p>
-                  <p className="text-[15px] text-[#1a2744]/65 leading-[1.75] mb-8">
-                    Tours can also be scheduled privately at a time that works for you. Use the AI agent below or call Mark directly.
-                  </p>
-                </>
-              ) : (
-                <p className="text-[15px] text-[#1a2744]/65 leading-[1.75] mb-8">
-                  No more public open houses are currently scheduled, but you can absolutely still see the home. Call Mark to arrange a private showing at a time that works for you — no waiting, no crowds, just you and the house.
-                </p>
-              )}
-              <a href="tel:8168535467" className="inline-flex items-center gap-2 bg-[#1a2744] hover:bg-[#243259] text-white text-[13px] font-semibold px-8 py-4 rounded-lg tracking-widest uppercase transition-colors duration-200">
-                📞 Call Mark: (816) 853-5467
-              </a>
+              <p className="text-[15px] text-[#1a2744]/65 leading-[1.75] mb-4">
+                762 Stonebridge Drive sold in October 2026.
+              </p>
+              <p className="text-[15px] text-[#1a2744]/65 leading-[1.75] mb-8">
+                If you own a house in the Parkes, I live here too, and I&apos;ll tell you straight what yours could sell for today. No obligation, no pressure.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a href="https://www.solomonhomeservices.com/#contact" target="_blank" rel="noopener noreferrer" className="inline-flex justify-center items-center gap-2 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[13px] font-semibold px-8 py-4 rounded-lg tracking-widest uppercase transition-colors duration-200">
+                  What&apos;s My House Worth? →
+                </a>
+                <a href="tel:8168535467" className="inline-flex justify-center items-center gap-2 bg-[#1a2744] hover:bg-[#243259] text-white text-[13px] font-semibold px-8 py-4 rounded-lg tracking-widest uppercase transition-colors duration-200">
+                  📞 Call Mark: (816) 853-5467
+                </a>
+              </div>
             </div>
-            <div className="flex flex-col gap-4 pt-2">
-              {openHouses.map((oh, idx) => (
-                <div key={idx} className={`rounded-2xl border transition-all duration-200 ${oh.featured ? "border-[#c9973a] bg-[#c9973a]/[0.04]" : "border-[#1a2744]/[0.08] bg-[#f5f0e8] hover:border-[#c9973a] hover:shadow-[0_4px_20px_rgba(201,151,58,0.12)]"}`}>
-                  <div className="grid items-start gap-5 px-7 py-6" style={{ gridTemplateColumns: oh.day ? "64px 1fr" : "1fr" }}>
-                    {oh.day && (
-                      <div className="text-center pt-1">
-                        <div className="text-[10px] font-semibold text-[#c9973a] tracking-widest uppercase">{oh.month}</div>
-                        <div className="text-[#1a2744] font-light leading-none my-0.5" style={{ fontFamily: "var(--font-display)", fontSize: 34 }}>{oh.day}</div>
-                        <div className="text-[10px] font-medium text-[#1a2744]/40 tracking-widest uppercase">{oh.dow}</div>
-                      </div>
-                    )}
-                    <div>
-                      <span className={`inline-block mb-2 text-[10px] font-bold px-3 py-1 rounded-full tracking-wider uppercase ${oh.badgeStyle === "gold" ? "bg-[#c9973a] text-white" : "bg-[#1a2744]/10 text-[#1a2744]"}`}>
-                        {oh.badge}
-                      </span>
-                      {oh.headline && <div className="text-[15px] font-semibold text-[#1a2744] mb-1">{oh.headline}</div>}
-                      <div className="text-[13px] font-medium text-[#1a2744] mb-1">{oh.time}</div>
-                      {oh.subline && <div className="text-[12px] text-[#1a2744]/55 leading-relaxed">{oh.subline}</div>}
-                      {oh.cta && (
-                        <a href={oh.cta.href} className="inline-flex items-center gap-2 mt-4 bg-[#c9973a] hover:bg-[#ddb564] text-white text-[12px] font-semibold px-5 py-2.5 rounded-lg tracking-widest uppercase transition-colors duration-200">
-                          {oh.cta.label}
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              ))}
+            <div className="rounded-2xl border border-[#c9973a] bg-[#c9973a]/[0.04] px-10 py-12 text-center">
+              <span className="inline-block mb-4 text-[11px] font-bold px-4 py-1.5 rounded-full tracking-wider uppercase bg-[#c9973a] text-white">Sold</span>
+              <div className="text-[#1a2744] font-light leading-tight mb-2" style={{ fontFamily: "var(--font-display)", fontSize: 28 }}>762 Stonebridge Drive</div>
+              <div className="text-[13px] font-medium text-[#1a2744]/60 tracking-wide mb-6">Longmont, CO 80503 · Sold October 2026</div>
+              <div className="text-[14px] text-[#1a2744]/70 leading-relaxed">Listed and sold by Mark Solomon, REALTOR®<br />Solomon Home Services at Real Broker, LLC</div>
             </div>
           </div>
         </div>
@@ -495,13 +392,13 @@ export default function StonebridgePage() {
                 Talk to an AI agent. <em className="italic text-[#c9973a]">Right now.</em>
               </h2>
               <p className="text-[16px] text-[#1a2744]/70 leading-[1.7] mb-8 max-w-[400px]">
-                Have questions about the property, the neighborhood, or the process? Our AI agent is available 24/7 — no hold music, no voicemail, no &quot;someone will be in touch.&quot; Just answers.
+                Have questions about the Parkes, what houses here sell for, or the process? Our AI agent is available 24/7 — no hold music, no voicemail, no &quot;someone will be in touch.&quot; Just answers.
               </p>
               <ul className="space-y-2">
                 {[
                   "Available 24 hours a day, 7 days a week",
                   "Answer questions about the property instantly",
-                  "Schedule a tour or request showing info",
+                  "Ask about house values in the Parkes",
                   "Connect to Mark Solomon directly if needed",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 text-sm font-medium text-[#1a2744]">

@@ -90,11 +90,11 @@ export default function Navbar() {
             <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#c9a84c] transition-all duration-300 group-hover:w-full" />
           </a>
           <a
-            href="#openhouse"
-            onClick={(e) => handleScrollToSection(e, "openhouse")}
+            href="#sold"
+            onClick={(e) => handleScrollToSection(e, "sold")}
             className="text-sm font-medium tracking-widests uppercase text-stone-200 hover:text-[#c9a84c] transition-colors relative group"
           >
-            Open House
+            Sold
             <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#c9a84c] transition-all duration-300 group-hover:w-full" />
           </a>
           <a
@@ -137,11 +137,11 @@ export default function Navbar() {
             Gallery
           </a>
           <a
-            href="#openhouse"
-            onClick={(e) => handleScrollToSection(e, "openhouse")}
+            href="#sold"
+            onClick={(e) => handleScrollToSection(e, "sold")}
             className="text-stone-200 hover:text-[#c9a84c] text-sm font-medium tracking-widest uppercase"
           >
-            Open House
+            Sold
           </a>
           <a
             href="https://www.solomonhomeservices.com/#contact"
