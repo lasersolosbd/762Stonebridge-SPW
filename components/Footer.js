@@ -1,9 +1,9 @@
 "use client";
 
 import { Mountain, Phone, Mail } from "lucide-react";
+import CurrentYear from "./CurrentYear";
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear(); 
 
   return (
     <footer className="bg-[#0f172a] text-stone-400 border-t border-white/[0.05] relative z-10">
@@ -118,7 +118,7 @@ export default function Footer() {
             </div>
 
             <p className="text-center text-stone-500">
-              © {currentYear} Solomon Home Services. All rights reserved.
+              © <CurrentYear /> Solomon Home Services. All rights reserved.
             </p>
           </div>
 
